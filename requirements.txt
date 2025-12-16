@@ -1,0 +1,7 @@
+bentoml==1.0.20
+scikit-learn
+pandas
+numpy
+joblib
+fastapi
+uvicorn
